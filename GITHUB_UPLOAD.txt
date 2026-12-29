@@ -1,0 +1,15 @@
+GITHUB UPLOAD
+
+1. Sign in to GitHub and create a new empty repository named iphone-backup-auditor.
+2. Do not initialize it with a README or license (these are already included).
+3. In Terminal, run:
+
+   cd """ + str(root) + """
+   git init
+   git add .
+   git commit -m "Initial iPhone backup auditor"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/iphone-backup-auditor.git
+   git push -u origin main
+
+Replace YOUR-USERNAME with your GitHub username.
